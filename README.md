@@ -24,6 +24,12 @@ npm run build
 npm run preview
 ```
 
+## Déploiement
+
+Le workflow `.github/workflows/pages.yml` vérifie le build sur les pull requests et publie automatiquement `dist/` sur GitHub Pages après chaque push sur `main`.
+
+Site publié : https://mikaj7169.github.io/Site-minecraft-mistral-5-flash/
+
 ## Stack
 
 Vite, TypeScript, CSS et Canvas 2D, sans framework ni dépendance runtime.
